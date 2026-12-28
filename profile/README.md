@@ -1,172 +1,69 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/HaorGrix/.github/main/profile/assets/logo.png" alt="HaorGrix" width="220" />
+<a href="https://haorgrix.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HaorGrix/.github/main/profile/assets/logo-dark-mode.png">
+    <img src="https://raw.githubusercontent.com/HaorGrix/.github/main/profile/assets/logo-light-mode.png" alt="HaorGrix" width="220">
+  </picture>
+</a>
 
-<br/><br/>
+### Software, AI and growth, built by one team
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3D5B6E,50:57819B,100:A9E0F6&height=220&section=header&text=HaorGrix&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Intelligent%20Systems%20%26%20Digital%20Products&descSize=18&descAlignY=62&descAlign=50" width="100%" />
-
-<br/>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=57819B&center=true&vCenter=true&repeat=true&width=620&height=40&lines=Build.+Automate.+Optimize.+Scale.;Enterprise+AI+%26+Data+Systems;Software+%26+Platform+Engineering;Digital+Experience+%26+Growth)](https://git.io/typing-svg)
-
-<!-- Social Badges -->
-<p>
-<a href="https://haorgrix.com"><img src="https://img.shields.io/badge/Website-haorgrix.com-A9E0F6?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-<a href="mailto:haorgrix@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-57819B?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/HaorGrix"><img src="https://img.shields.io/badge/GitHub-Follow-3D5B6E?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://www.linkedin.com/company/haorgrix"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-</p>
-
-<img src="https://komarev.com/ghpvc/?username=HaorGrix&style=flat-square&color=57819B&label=PROFILE+VIEWS" alt="Profile Views" />
+[Website](https://haorgrix.com) &nbsp;|&nbsp; [Services](https://haorgrix.com/services) &nbsp;|&nbsp; [Products](https://haorgrix.com/products) &nbsp;|&nbsp; [Client work](https://haorgrix.com/clients) &nbsp;|&nbsp; [Free tools](https://haorgrix.com/tools/) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/company/haorgrix)
 
 </div>
 
----
+HaorGrix designs, builds and runs software for businesses, and makes its own products. We are a [team of 14](https://haorgrix.com/team) from Bangladesh, working with clients in Bangladesh, the UK and the US. The company was started by five friends from Habiganj and is named after the haors, the wide wetlands of our home.
 
-## 🧰 Free Tools
+## What we do
+- **Web platforms and SaaS.** Customer portals, internal systems and multi-tenant products, from first version to daily operation.
+- **AI and automation.** Assistants, agents and workflows that take over repetitive work inside the systems a business already uses.
+- **Apps.** Mobile, desktop and editor applications for iOS, Android, Mac, Windows and Linux.
+- **Data, cloud and security.** Data pipelines, hosting, releases, monitoring and protection.
+- **Design and growth.** Brand identity, interfaces, search, content, email and advertising.
 
-**[85+ free developer & business tools →](https://haorgrix.com/tools)** — JSON/SQL formatters, PDF merge / compress / watermark / OCR, invoice / receipt / payslip generators with 19 templates, image tools, timezone & health calculators. 100% client-side: no uploads, no account, works offline.
+## Client work
 
-Explore the full studio at **[haorgrix.com](https://haorgrix.com)**.
-
----
-
-## About HaorGrix
-
-We build intelligent systems for modern enterprises. From AI/ML pipelines to full-stack platforms to bespoke design systems, HaorGrix delivers production-grade engineering at the intersection of AI, software, and design.
-
-```py
-class HaorGrix:
-    tagline   = "Build. Automate. Optimize. Scale."
-    pillars   = ["AI & Data", "Software & Platforms", "Design & Growth"]
-    based     = "Dhaka, Bangladesh"
-    serves    = "Global enterprises and ambitious local businesses"
-    stack     = ["Next.js", "FastAPI", "Python", "TypeScript", "PostgreSQL"]
-```
-
--  **Enterprise AI & Data Systems** -- ML pipelines, computer vision, NLP, large-scale scraping, predictive modeling
--  **Software & Platform Engineering** -- custom SaaS, enterprise operations systems, internal tools, mobile apps
--  **Digital Experience & Growth** -- brand identity, conversion-optimized websites, marketing automation
--  **Productized Solutions** -- AI Receptionist, LMS, invoicing tools and more
--  **Engagement Models** -- end-to-end project delivery, dedicated teams, data & API licensing
-
----
-
-## What We Do
-
-### Enterprise AI & Data Systems
-Computer vision, NLP, predictive models, anomaly detection, large-scale data ingestion, dataset curation and licensing, custom ML pipelines.
-
-### Software & Platform Engineering
-Custom SaaS platforms, enterprise operations systems, internal dashboards, customer portals, mobile apps, API integrations across the modern SaaS stack.
-
-### Digital Experience & Growth
-Brand identity systems, conversion-optimized websites and landing pages, marketing automation, lead generation engines, full digital launches.
-
----
-
-## How We Work With You
-
-| Engagement | Best For |
+| Client | What we built |
 |---|---|
-| **End-to-End Project Delivery** | Fixed-scope builds with clear deliverables and timelines |
-| **Dedicated Engineering Teams** | Monthly retainer for ongoing product development |
-| **Data & API Licensing** | Access our datasets and APIs without building software |
+| **[Fly Education](https://haorgrix.com/clients/fly-education)**, Bangladesh | Public website, 14 free student tools and one workspace for leads, student files and conversations. Its search covers 500,000+ programmes in 23 countries. |
+| **[Pi Credits](https://haorgrix.com/clients/pi-credits)**, USA | Multi-tenant platform where law firms prepay medication for injured clients and track every credit to settlement. From proposal to production in about six weeks. |
+| **[DiVYO Health Solutions](https://haorgrix.com/clients/divyo-health)**, USA | One record of every UPS and FedEx shipment, with insurance submitted automatically. |
+| **[FizzBrush](https://haorgrix.com/clients/fizzbrush)**, UK | Brand, website and operations system for a London decorating company. |
+| **[Podium Tutoring](https://haorgrix.com/clients/podium-tutoring)**, USA | Brand, social media, advertising and email. Cleaning its email list took the bounce rate from 6.7% to 1.6% in a month. |
 
----
+[See all client work](https://haorgrix.com/clients)
 
-## Featured Products
+## Our products
 
-### AI Receptionist & Clinic Management
-Production-grade AI chat, appointments, prescriptions, queue, video consultations, and patient portal -- built for clinics that want one platform end-to-end.
+**Desktop and editor**
+- **[FileGrix](https://github.com/HaorGrix/ultimate-viewer)**: opens 527 file types inside VS Code, Cursor and similar editors, and converts between 5,186 format pairs. Free, open source and offline. Install from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=haorgrix.ultimate-viewer) or [Open VSX](https://open-vsx.org/extension/musfiqurtuhin/ultimate-viewer).
+- **[TaskGrix](https://haorgrix.com/products/taskgrix)**: sticky to-do lists that stay in view on your desktop. Early access.
+- **[ClipGrix](https://haorgrix.com/products/clipgrix)**: encrypted clipboard history for Mac, Windows and Linux. Early access.
 
-[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github)](https://github.com/HaorGrix/haorgrix-ai-receptionist)
+**Platforms for business**
+- **[Reiva](https://haorgrix.com/products/reiva)**: AI receptionist and clinic system that answers patients in Bangla and English, books appointments and runs the daily queue.
+- **[EduGrix](https://haorgrix.com/products/edugrix)**: Bangla-first platform for schools and coaching centres, covering attendance, tests, marksheets and fees.
+- **[Prospector](https://haorgrix.com/products/prospector)**: finds people who match your ideal customer and verifies their work email.
+- **[Clearlist](https://haorgrix.com/products/clearlist)**: cleans an email list before you send to it.
 
-### HaorGrix Edu Platform
-A modern LMS for schools and coaching centers. Course delivery, scheduling, grading, payments. `Next.js` `Express` `Prisma` `TypeScript`.
+**AI agents**
+- **[MCP servers](https://haorgrix.com/products/mcp)**: 34 servers that let AI assistants work with Cloudflare, AWS, GitHub, Google Analytics, Meta and more. Changes are previewed before they run.
 
-[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github)](https://github.com/HaorGrix/edu-platform)
+**Free for everyone**
+- **[HaorGrix Tools](https://haorgrix.com/tools/)**: 320 online tools for PDFs, images, audio, video, text and business. No sign-up, and most run on your own device.
+- **Android apps**: [ProVocab](https://haorgrix.com/products/vocab), [Grammar Gladiator](https://haorgrix.com/products/grammar-gladiator) and [Warranty Tracker](https://haorgrix.com/products/warranty).
 
-### Invoice Generator
-Free invoice generator built for Bangladesh -- BDT, USD, GBP, EUR and more. Used by freelancers and small businesses across the region.
+## How we work
+- **You talk to the people who build it.** Founders work on every project, with no account managers in between.
+- **One team, start to finish.** The people who design and build a system also launch and maintain it.
+- **Automation with control.** Software does the routine work, and people approve what matters.
+- **Privacy by design.** When a job can run on the user's own device, it does.
 
-[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github)](https://github.com/HaorGrix/haorgrix-invoice-generator)
+## Open source
+FileGrix is our main public project. Bug reports, file samples and pull requests are welcome in [its repository](https://github.com/HaorGrix/ultimate-viewer/issues). Most of our other repositories are private because they hold client or product code.
 
----
+To report a security problem, please follow our [security policy](https://github.com/HaorGrix/.github/blob/main/SECURITY.md).
 
-## Tech Stack
-
-<div align="center">
-
-**Frontend**
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-**Backend**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-**Data & AI**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-
-**Cloud & DevOps**
-
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
-</div>
-
----
-
-## Brand Palette
-
-<div align="center">
-
-| ![](https://singlecolorimage.com/get/3D5B6E/80x80) | ![](https://singlecolorimage.com/get/57819B/80x80) | ![](https://singlecolorimage.com/get/A9E0F6/80x80) | ![](https://singlecolorimage.com/get/D4F0FB/80x80) | ![](https://singlecolorimage.com/get/2E4A5A/80x80) |
-|:---:|:---:|:---:|:---:|:---:|
-| **Deep Steel** | **Steel Blue** | **Soft Sky** | **Pale Sky** | **Dark Steel** |
-| `#3D5B6E` | `#57819B` | `#A9E0F6` | `#D4F0FB` | `#2E4A5A` |
-
-</div>
-
----
-
-## The Team
-
-A multidisciplinary team of engineers, designers, and researchers shipping intelligent systems out of Dhaka, Bangladesh -- with collaborators across Toledo, Ohio and beyond. We have published research in IEEE venues, deployed AI in production, designed brand systems, and shipped over a dozen products to market.
-
----
-
-<div align="center">
-
-## Let's Build Something
-
-```
-> HaorGrix.connect("Intelligent systems for the next decade.")
-```
-
-<a href="mailto:haorgrix@gmail.com"><img src="https://img.shields.io/badge/Start_a_Project-57819B?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/HaorGrix"><img src="https://img.shields.io/badge/Browse_Repos-3D5B6E?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://www.linkedin.com/company/haorgrix"><img src="https://img.shields.io/badge/Follow_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A9E0F6,50:57819B,100:3D5B6E&height=120&section=footer" width="100%" />
-
-<samp>[ HaorGrix ]  //  Build. Automate. Optimize. Scale.  //  Dhaka  ·  Toledo</samp>
-
-</div>
+## Work with us
+Tell us what you need at **[haorgrix.com/contact](https://haorgrix.com/contact)** or write to **[hello@haorgrix.com](mailto:hello@haorgrix.com)**.
