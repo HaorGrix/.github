@@ -48,7 +48,7 @@ HaorGrix designs, builds and runs software for businesses, and makes its own pro
 - **[Clearlist](https://haorgrix.com/products/clearlist)**: cleans an email list before you send to it.
 
 **AI agents**
-- **[MCP servers](https://haorgrix.com/products/mcp)**: 34 servers that let AI assistants work with Cloudflare, AWS, GitHub, Google Analytics, Meta and more. Changes are previewed before they run.
+- **[MCP servers](https://haorgrix.com/products/mcp)**: 34 servers that let AI assistants work with Cloudflare, AWS, GitHub, Google Analytics, Meta and more. Most can preview a change before it runs, and destructive actions need explicit confirmation.
 
 **Free for everyone**
 - **[HaorGrix Tools](https://haorgrix.com/tools/)**: 320 online tools for PDFs, images, audio, video, text and business. No sign-up, and most run on your own device.
